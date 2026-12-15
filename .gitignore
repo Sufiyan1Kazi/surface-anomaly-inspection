@@ -1,0 +1,44 @@
+﻿# Virtual environment & Python cache
+.venv/
+__pycache__/
+*.pyc
+
+# Raw and processed image datasets and results
+anomaly_mold/
+anomaly_mold_dataset/
+mold_dataset_cropped_GV/
+mold_dataset_cropped_mixed_anomaly/
+mold_dataset_cropped_UVC/
+mold_dataset_initial_warmlight/
+mold_whiter_lightning/
+yolox_coco_dataset/
+yolox_mold_dataset/
+yolo_dataset_raw_mix/
+result/
+
+# Upstream YOLOX repo & large binary weights/memory banks (>100 MB)
+YOLOX/
+YOLOX_outputs/
+weights/
+*.pt
+*.pth
+
+
+.venv/
+__pycache__/
+*.pyc
+YOLOX/
+YOLOX_outputs/
+archive/
+
+# local datasets, trained weights, and test outputs
+data/*
+!data/.gitkeep
+models/*
+!models/.gitkeep
+results/*
+!results/.gitkeep
+*.pth
+*.pt
+*.onnx
+*.mp4
